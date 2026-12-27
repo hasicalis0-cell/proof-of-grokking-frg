@@ -5,7 +5,7 @@
 * *From Fixed Points to Scaling Laws: A Parameter-Free Prediction of Grokking Phase Transitions in Large Language Models Using the Functional Renormalization Group* (2026)
 * *The Cosmology of the Living Cell: A Unified Biological Model of the Observable Universe as a Human Cell*
 * Ai.vixra.org: https://ai.vixra.org/abs/2601.0069
-* Zenodo DOI: 10.5281/zenodo.23995325](https://doi.org)](https://doi.org/10.5281/zenodo.20649888
+* Zenodo DOI: https://doi.org/10.5281/zenodo.20649888
 
 ---
 
