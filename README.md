@@ -4,15 +4,15 @@
 **Theoretical Foundations:**  
 - *From Fixed Points to Scaling Laws: A Parameter-Free Prediction of Grokking Phase Transitions in Large Language Models Using the Functional Renormalization Group* (2026)
 - *The Cosmology of the Living Cell: A Unified Biological Model of the Observable Universe as a Human Cell*
-- Ai.vixra.org: https://ai.vixra.org/abs/2601.0069
-- Zenodo DOI: https://doi.org/10.5281/zenodo.23995325
+- Ai.vixra.org: [https://ai.vixra.org/abs/2601.0069](https://ai.vixra.org/abs/2601.0069)
+- Zenodo DOI: [https://doi.org/10.5281/zenodo.23995325](https://doi.org/10.5281/zenodo.23995325)
 
 ---
 
 ## Sepolia Live Deployment & Verified Proof
 
 - **Contract:** `ProofOfGrokkingVerifier` (`0x59e908a58dE8b4Be85f649bbc846A3a2155c0eCA`)
-- **Explorer:** https://sepolia.etherscan.io/address/0x59e908a58dE8b4Be85f649bbc846A3a2155c0eCA#code
+- **Explorer:** [https://sepolia.etherscan.io/address/0x59e908a58dE8b4Be85f649bbc846A3a2155c0eCA#code](https://sepolia.etherscan.io/address/0x59e908a58dE8b4Be85f649bbc846A3a2155c0eCA#code)
 - **Verification:** Source Code Verified (Exact Match, Solidity `v0.8.34`, MIT)
 - **Sample Model Hash:** `0x1111111111111111111111111111111111111111111111111111111111111111`
 - **Verified Metrics (`verifiedModels`):**
@@ -51,5 +51,5 @@ A model is certified as having reached the stable NESS generalization attractor 
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
-   pip install --no-cache-dir torch --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
+   pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
    pip install --no-cache-dir numpy scipy
